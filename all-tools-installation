@@ -10,6 +10,14 @@ sudo yum install git -y
 
 sudo yum install java-17-amazon-corretto.x86_64
 
+Jenkins (2.541.x) officially supports:
+
+Java 11 ✅
+Java 17 ✅ (recommended)
+Java 21 ✅ (newer LTS)
+
+❌ Java 23 → unsupported → service fails to start
+
 
 #------------jenkins install-------------
 sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
