@@ -18,6 +18,8 @@ Java 21 ✅ (newer LTS)
 
 ❌ Java 23 → unsupported → service fails to start
 
+sudo yum install java-21-amazon-corretto.x86_64                                                   
+
 
 #------------jenkins install-------------
 sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
